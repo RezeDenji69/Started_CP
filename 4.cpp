@@ -35,7 +35,7 @@ int main()
     {
         if (command[i] == 'G')
         {
-            output.push_back('G');  // Btw I just learned string.push_back operation
+            output.push_back('G');  // Btw I just learned string.push_back operation 😊
         }
         else if (command[i] == '(')
         {
